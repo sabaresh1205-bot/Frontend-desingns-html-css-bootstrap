@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Profile</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <style>
+    .bg {
+      background-image: url('userprofile.jpg');
+    }
+    .mt {
+      margin-top: 90px;
+    }
+    .box {
+      height: auto;
+      width: auto;
+    }
+    .gr {
+      background: green;
+    }
+    .sidebar {
+      background-color: black;
+      color: white;
+      min-height: 550px;
+      max-width: 55px;
+    }
+    .menu-vertical {
+      background: black;
+      height: 100%;
+    }
+    .menu-vertical li a {
+      display: block;
+      color: #fff;
+      padding: 8px 8px;
+      text-decoration: none;
+    }
+    .menu-vertical li a:hover:not(.active) {
+      background: #111;
+    }
+  </style>
+</head>
+<body class="bg">
+
+ 
+  <div class="container-fluid">
+    <div class="row">
+      <div class="col-lg-12 d-flex d-row">
+        <h1 class="text-light mt me-5 ms-auto">User Profile</h1>
+      </div>
+    </div>
+  </div>
+  <div class="container-fluid">
+    <div class="row">
+      <div class="col-lg-12">
+        <div class="box ms-5 me-5 bg-light">
+          <div class="d-flex flex-row align-items-center py-0 border-bottom">
+            <span class="text-light gr px-3 py-3">SM</span>
+            <span class="px-2">AutoFlow</span>
+            <a href="#" class="text-decoration-none text-secondary">View Profile</a>
+            <a href="#" class="text-decoration-none text-dark ms-auto"><i class="fa fa-plus-circle"></i> Create Flow</a>
+            <a href="#" class="border-start border-1 border-secondary ms-4 mt-2 mb-2 text-secondary"><i class="fa fa-chart-line ms-4"></i></a>
+            <a href="#" class="text-decoration-none text-secondary"><i class="fa fa-graduation-cap ms-5"></i></a>
+            <a href="#" class="text-decoration-none text-secondary"><i class="fa fa-bell ms-5"></i></a>
+            <a href="#"><img src="menuserprofile.jpg" alt="no Image" class="rounded-circle ms-4 me-4" style="height: 40px;width:40px;"></a>
+          </div>
+
+          <div class="container-fluid">
+            <div class="row">
+              <!-- Sidebar -->
+              <div class="col-md-1 sidebar">
+                <ul class="nav d-flex flex-column menu-vertical">
+                  <li class="nav-item"><a href="#" class="nav-item"><i class="fa fa-desktop text-secondary mt-3"></i></a></li>
+                  <li class="nav-item"><a href="#" class="nav-item"><i class="fa fa-diagram-project text-light mt-3 active"></i></a></li>
+                  <li class="nav-item"><a href="#" class="nav-item"><i class="fa fa-envelope text-secondary mt-3"></i></a></li>
+                  <li class="nav-item"><a href="#" class="nav-item"><i class="fa fa-bell text-secondary mt-3"></i></a></li>
+                  <li class="nav-item"><a href="#" class="nav-item"><i class="fa fa-gear text-secondary mt-3"></i></a></li>
+                </ul>
+              </div>       
+              <div class="col-md-11">
+               <div class="nav navbar-expand-lg d-flex flex-row container bg-light">
+                  <div class="d-flex flex-column text-center mt-2 ms-4 px-4">
+                    <a href="#" class="nav-item text-decoration-none"><i class="fa fa-user text-info"></i></a>
+                    <a href="#" class="nav-item text-decoration-none"><small class="text-info">View Profile</small></a>
+                  </div>
+                  <div class="d-flex flex-column text-center mt-2 ms-4">
+                    <a href="#" class="nav-item text-decoration-none"><i class="fa fa-envelope text-secondary"></i></a>
+                    <a href="#" class="nav-item text-decoration-none"><small class="text-secondary">Email Settings</small></a>
+                  </div>
+                  <div class="d-flex flex-column text-center mt-2 ms-4">
+                    <a href="#" class="nav-item text-decoration-none"><i class="fa fa-bell text-secondary"></i></a>
+                    <a href="#" class="nav-item text-decoration-none"><small class="text-secondary">Notifications</small></a>
+                  </div>
+                </div>
+
+                <hr style="width: 1179px">
+                <h4 class="text-secondary ms-4 px-4">View Profile</h4>
+
+                <!-- View Profile + Subscription in one row -->
+                <div class="d-flex ms-4 mt-3 flex-wrap">
+
+                  <!-- View Profile Section -->
+                  <div>
+                    <div class="d-flex">
+                      <img src="menuserprofile.jpg" alt="no Image" class="rounded-circle ms-5 mt-2" style="height: 80px;width:80px;">
+                      <div class="flex-column ms-4">
+                        <h6 class="fw-bold mt-2">Halil ibrahim Nuroglu</h6>
+                        <div class="text-secondary">Marketing Specialist</div>
+                        <span style="height: 15px;width: 15px;background-color: white;color: green;" class="rounded-pill px-2">
+                          <i class="fa fa-plus-circle"></i> Active
+                        </span>
+                      </div>
+                      <div class="flex-column ms-5 px-5">
+                        <h6 class="mt-2 fw-bold">Company</h6>
+                        <p class="text-secondary">Intellia</p>
+                      </div>
+                    </div>
+
+                    <div class="d-flex flex-row ms-5 mt-3 border-bottom" style="width:500px">
+                      <div class="d-flex flex-column mt-1">
+                        <small class="text-secondary">TOTAL</small>
+                        <small class="text-secondary">CANVAS FLOW</small>
+                        <h4>57</h4>
+                      </div>
+                      <div class="d-flex flex-column ms-4 mt-1">
+                        <small class="text-secondary">TOTAL</small>
+                        <small class="text-secondary">SENTENCE FLOW</small>
+                        <h4>26</h4>
+                      </div>
+                      <div class="d-flex flex-column ms-4 mt-4">
+                        <small class="text-secondary">TOTAL FLOW</small>
+                        <h4>83</h4>
+                      </div>
+                      <div class="d-flex flex-column ms-4 mt-4">
+                        <small class="text-secondary">ALL ACTION</small>
+                        <h4>578</h4>
+                      </div>
+                    </div>
+
+                    <div style="height:auto;width: 500px;background-color: white;" class="mt-4 ms-5">
+                      <div class="d-flex flex-row border-bottom">
+                        <h6 class="ms-2 mt-2">Profile Details</h6>
+                        <a href="#" class="ms-auto mt-2 me-3 text-decoration-none text-secondary">
+                          <i class="fa fa-user text-secondary"></i> Edit Profile
+                        </a>
+                      </div>
+                      <div class="mt-4 ms-5 d-flex">
+                        <small class="text-secondary">Name</small>
+                        <small class="ms-4">Walter White</small>
+                      </div>
+                      <div class="mt-4 ms-5 d-flex">
+                        <small class="text-secondary">Email</small>
+                        <small class="ms-4">walterwhite@gmail.com</small>
+                      </div>
+                      <div class="mt-4 ms-5 d-flex">
+                        <small class="text-secondary">Phone</small>
+                        <small class="ms-4">9876543210</small>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div style="height:auto;width: 400px;background-color: white;" class="ms-5 mt-0">
+                    <h6><i class="fa fa-key mt-2 ms-3"></i> Subscription</h6>
+                    <div class="d-flex flex-row">
+                      <div class="flex-column ms-3">
+                        <small class="text-secondary">CREATION DATE</small><br>
+                        <small class="text-secondary">20/11/2016</small>
+                      </div>
+                      <div class="flex-column ms-auto me-3">
+                        <small class="text-secondary">FINISH DATE</small><br>
+                        <small class="text-secondary">20/11/2017</small>
+                      </div>
+                    </div>
+                    <hr>
+                    <div class="d-flex flex-row">
+                      <div class="flex-column ms-3">
+                        <small class="text-secondary">KEY</small>
+                        <p>28494-5837-420</p>
+                      </div>
+                      <div class="border-start border-2 ms-5"></div>
+                      <div class="flex-column ms-auto me-3">
+                        <small class="text-secondary">SUBSCRIPTION TYPE</small>
+                        <p>Licensed</p>
+                      </div>
+                    </div>
+                    <progress value="78" max="100" style="border:3px solid black;width: 350px;height: 20px;" class="rounded-pill ms-4"></progress>
+                    <div class="d-flex flex-row">
+                      <div class="mt-2 ms-4">
+                        <h3>61</h3>
+                        <small class="text-secondary">LEFT DAYS</small>
+                      </div>
+                      <div class="ms-auto me-3 mt-3">
+                        <button class="btn text-light bg-info rounded-pill px-3 py-1">RENEW LICENCE</button>
+                      </div>
+                    </div>
+                  </div>
+                </div> 
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
